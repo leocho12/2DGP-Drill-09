@@ -19,13 +19,11 @@ def remove_object(o):
     raise Exception("world에 없는 객체를 지우려고 합니다.")
 
 def update():
-    # 업데이트 도중 추가/삭제로 인한 문제 방지: 레이어 복사본으로 순회
     for layer in world:
         for o in list(layer):
             o.update()
 
 def render():
-    # 렌더 도중 추가/삭제로 인한 문제 방지: 레이어 복사본으로 순회
     for layer in world:
         for o in list(layer):
             o.draw()
